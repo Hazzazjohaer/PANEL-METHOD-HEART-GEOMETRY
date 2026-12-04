@@ -1,3 +1,4 @@
+<img width="2000" height="1200" alt="02_spm_streamlines_velocity" src="https://github.com/user-attachments/assets/c0881865-61ca-4cee-b782-bda4d3ba1267" />
 # Panel Methods for a Heart-Shaped Body
 
 Python implementation of the constant-strength source and vortex panel methods
