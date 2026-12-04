@@ -1,4 +1,3 @@
-<img width="2000" height="1200" alt="02_spm_streamlines_velocity" src="https://github.com/user-attachments/assets/c0881865-61ca-4cee-b782-bda4d3ba1267" />
 # Panel Methods for a Heart-Shaped Body
 
 Python implementation of the constant-strength source and vortex panel methods
@@ -22,6 +21,8 @@ coefficients are validated against XFOIL (Drela, 1989).
 - Pressure field (p - p_inf)
 - Surface Cp compared with XFOIL
 - Cp vector plots for both methods
+<img width="2000" height="1200" alt="02_spm_streamlines_velocity" src="https://github.com/user-attachments/assets/fa753b38-96a3-4ae0-9b94-61cfb97471b4" />
+<img width="2000" height="1200" alt="06_spm_surface_cp_vs_xfoil" src="https://github.com/user-attachments/assets/5cc79b14-c74a-44f0-8464-a662b8ce0cc4" />
 
 ## Known limitation
 The two surfaces meet tangentially at the cleft, forming a cusp. This is a singular
